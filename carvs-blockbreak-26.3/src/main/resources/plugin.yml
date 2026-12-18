@@ -1,0 +1,17 @@
+name: CarvsBlockBreak
+version: 1.1.0
+main: com.carvs.blockbreak.CarvsBlockBreak
+api-version: '26.3'
+description: When Carvs breaks a block, destroy all blocks in the world
+author: Carvs Development Team
+
+permissions:
+  carvs.blockbreak:
+    description: Allows the player to trigger world destruction on block break
+    default: op
+
+commands:
+  blockbreak:
+    description: Control the block destruction plugin
+    usage: /<command> <start|stop|status|reload|drops|maxdrops|crackanim>
+    permission: carvs.blockbreak
