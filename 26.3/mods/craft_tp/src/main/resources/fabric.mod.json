@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "crafttp",
+  "version": "${version}",
+  "name": "CraftTP 合成传送",
+  "description": "合成任意物品后随机传送，默认在主世界与下界之间切换，支持三维度模式。",
+  "authors": [],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "dev.crafttp.CraftTp"
+    ]
+  },
+  "mixins": [
+    "crafttp.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}

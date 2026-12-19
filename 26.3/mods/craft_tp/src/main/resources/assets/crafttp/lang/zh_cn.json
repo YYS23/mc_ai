@@ -1,0 +1,7 @@
+{
+  "crafttp.dim.overworld": "主世界",
+  "crafttp.dim.the_nether": "下界",
+  "crafttp.dim.the_end": "末地",
+  "crafttp.msg.arrived": "已传送 → %s (%s, %s, %s)",
+  "crafttp.msg.void": "你被丢进了虚空"
+}

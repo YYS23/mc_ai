@@ -1,0 +1,7 @@
+{
+  "crafttp.dim.overworld": "Overworld",
+  "crafttp.dim.the_nether": "Nether",
+  "crafttp.dim.the_end": "The End",
+  "crafttp.msg.arrived": "Teleported → %s (%s, %s, %s)",
+  "crafttp.msg.void": "You were thrown into the void"
+}
