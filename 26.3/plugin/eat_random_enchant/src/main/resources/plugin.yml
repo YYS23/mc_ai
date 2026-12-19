@@ -1,0 +1,18 @@
+name: EatRandomEnchant
+version: 1.0.0
+main: com.mceat.eatrandomenchant.EatRandomEnchantPlugin
+api-version: '26.3'
+description: Grants a completely random enchantment (including curses) every time a player eats something.
+commands:
+  eatrandomenchant:
+    description: Manage EatRandomEnchant settings
+    aliases: [ere, eatenchant]
+    usage: /ere <toggle|reload|test|status>
+    permission: eatrandomenchant.admin
+permissions:
+  eatrandomenchant.use:
+    description: Allows receiving random enchantments when eating
+    default: true
+  eatrandomenchant.admin:
+    description: Allows managing EatRandomEnchant
+    default: op

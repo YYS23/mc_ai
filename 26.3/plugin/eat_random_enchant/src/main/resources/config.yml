@@ -1,0 +1,34 @@
+# 是否启用插件功能
+enabled: true
+
+# 是否仅在吃“食物”时触发（true = 仅限食物/蜂蜜瓶，排除普通水瓶/药水/牛奶；false = 任何可食用/饮用消耗品均可触发）
+only-edible: true
+
+# 附魔目标选择模式：
+# ANY_INVENTORY_ITEM : 从背包、快捷栏、副手、盔甲栏中完全随机挑选一个非空物品（无视物品类型限制，任何方块/工具/装备都可能被附魔）
+# EQUIPPED_FIRST     : 优先从盔甲栏、主手、副手挑选；若身上没有穿戴/手持物品，再从背包随机挑选
+# ENCHANTABLE_ONLY   : 仅挑选原版允许接受该附魔的装备/工具；若背包里没有可附魔装备则跳过本次触发
+target-mode: ANY_INVENTORY_ITEM
+
+# 负面附魔（诅咒，如绑定诅咒、消失诅咒）的权重倍率：
+# 1.0 = 与所有普通附魔完全等概率随机；大于 1.0 会提高诅咒出现概率；0.0 = 禁用诅咒
+curse-weight-multiplier: 1.0
+
+# 附魔等级设置：
+# min-level: 随机等级下限（最小为 1）
+min-level: 1
+# max-level-override: 随机等级上限；设为 0 表示使用该附魔的原版最高等级（例如锋利 1~5、诅咒 1）
+max-level-override: 0
+
+# 当随机到的附魔已经存在于该物品上时的处理方式：
+# UPGRADE : 若随机等级不高于当前等级则 +1 级，否则取更高值（受 max-stacked-level 限制）
+# ADD     : 直接累加等级（受 max-stacked-level 限制）
+# HIGHEST : 保留两者中的较高等级
+# REPLACE : 直接覆盖为新随机等级
+stack-mode: UPGRADE
+max-stacked-level: 10
+
+# 反馈提示设置
+send-chat-message: true
+send-actionbar: true
+play-sound: true
