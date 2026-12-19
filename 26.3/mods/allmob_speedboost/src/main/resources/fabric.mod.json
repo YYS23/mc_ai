@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "speedboost",
+  "version": "1.0.0",
+  "name": "全体加速",
+  "description": "给所有生物（玩家、怪物、动物、村民等）的移动速度挂 +20% 的属性修饰符（等同速度 I），不占药水效果栏、牛奶洗不掉；可用 /speedboost 指令即时调整。",
+  "authors": [
+    "豆包"
+  ],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "speedboost.SpeedBoostMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.0",
+    "minecraft": "*",
+    "java": ">=25"
+  },
+  "mixins": [
+    {
+      "config": "speedboost.mixins.json"
+    }
+  ]
+}
