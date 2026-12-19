@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "craftbomb",
+  "version": "1.1.0-client",
+  "name": "工作台炸弹（纯客户端）",
+  "description": "只做客户端界面：隐藏工作台界面右上角的配方书按钮。爆炸判定由服务端 CraftBombPaper 插件负责，本 jar 不要装到服务端。",
+  "authors": [
+    "豆包"
+  ],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "main": [
+      "craftbomb.CraftBombMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.0",
+    "minecraft": "*",
+    "java": ">=25"
+  },
+  "mixins": [
+    {
+      "config": "craftbomb.client.mixins.json"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "craftbomb",
+  "version": "1.0.2",
+  "name": "工作台炸弹",
+  "description": "打开工作台界面超过设定时间（默认 2.8 秒），就以工作台为中心爆炸，威力等同闪电苦力怕（6.0），同时禁用配方书。可用 /craftbomb 指令即时调整参数。",
+  "authors": [
+    "豆包"
+  ],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "craftbomb.CraftBombMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.0",
+    "minecraft": "*",
+    "java": ">=25"
+  },
+  "mixins": [
+    {
+      "config": "craftbomb.mixins.json"
+    },
+    {
+      "config": "craftbomb.client.mixins.json",
+      "environment": "client"
+    }
+  ]
+}
+
+

@@ -1,0 +1,17 @@
+name: CraftBombPaper
+version: 1.1.0
+main: craftbomb.paper.CraftBombPaper
+api-version: '26.3'
+description: 指定玩家打开工作台界面超过设定时间，就以玩家身体中心爆炸（威力等同闪电苦力怕）。
+author: 豆包
+
+commands:
+  craftbomb:
+    description: 调节工作台炸弹参数、指定生效玩家
+    usage: /craftbomb status
+    permission: craftbomb.admin
+
+permissions:
+  craftbomb.admin:
+    description: 允许修改工作台炸弹参数与生效名单
+    default: op

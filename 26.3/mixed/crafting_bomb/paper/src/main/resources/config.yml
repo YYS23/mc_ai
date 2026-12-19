@@ -1,0 +1,13 @@
+# 工作台炸弹 · Paper 配置
+# 打开工作台界面多少秒后爆炸
+delaySeconds: 2.8
+# 爆炸威力：普通苦力怕 3.0，闪电苦力怕 6.0
+power: 6.0
+# 爆炸后冷却秒数（期间重新打开不会立刻爆）
+cooldownSeconds: 5.0
+# 是否产生火焰
+fire: false
+# 总开关
+enabled: true
+# 生效玩家（玩家名或 UUID），留空表示谁都不炸
+players: []

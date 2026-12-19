@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "package": "craftbomb.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "minVersion": "0.8",
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "mixins": [
+    "MinecraftServerMixin",
+    "CraftingTableBlockMixin",
+    "CommandsMixin",
+    "ServerGamePacketListenerImplMixin"
+  ]
+}
