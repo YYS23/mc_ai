@@ -1,0 +1,6 @@
+name: ItemBomb
+version: '1.0.0'
+main: com.mcitemboom.itembomb.ItemBombPlugin
+api-version: '26.3'
+description: Dropped items explode after 2.8 seconds with charged creeper power.
+author: mcitemboom

@@ -1,0 +1,19 @@
+# 掉落物炸弹配置
+
+# 掉落物生成后多久爆炸（tick，20 tick = 1 秒；56 tick = 2.8 秒）
+delay-ticks: 56
+
+# 爆炸威力：原版苦力怕为 3.0，充能（闪电）苦力怕为 6.0
+power: 6.0
+
+# 是否破坏方块
+break-blocks: true
+
+# 是否点火
+set-fire: true
+
+# 每 tick 最多同时爆炸多少个，防止一次掉落大量物品卡服；0 表示不限制
+max-explosions-per-tick: 8
+
+# 爆炸炸出来的方块/怪物掉落是否也继续变炸弹（连锁反应）
+chain-reaction: false
