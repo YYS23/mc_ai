@@ -65,3 +65,6 @@ Minecraft 26.3 / Fabric Loader 0.20.1 / Java 25。与「工作台炸弹」「地
 2. `/speedboost status` 显示 +20.00%；`/speedboost 1` 后变成明显翻倍，`/speedboost off` 立刻回原速。
 3. 喝牛奶、死亡重生后加速仍在（因为它不是药水效果）。
 4. 存档里早就存在的动物：走到附近（进入加载与 tick）后也会带上加速。
+
+## 已知问题
+1. 苦力怕爆炸后可以白嫖效果
