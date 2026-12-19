@@ -1,0 +1,19 @@
+name: McKnockback
+version: 1.0.0
+main: com.carvs.mcknockback.McKnockbackPlugin
+api-version: '26.3'
+description: Hostile mob attacks knock players back; the level is adjustable in-game.
+author: Carvs
+
+commands:
+  knockback:
+    description: Show or change the global knockback level
+    usage: /knockback <0-100|info|reload>
+    aliases: [kb]
+    permission: mcknockback.admin
+    permission-message: You do not have permission to use this command.
+
+permissions:
+  mcknockback.admin:
+    description: Allows viewing and changing the knockback level
+    default: op

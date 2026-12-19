@@ -1,0 +1,28 @@
+# McKnockback 配置文件
+# 修改后可用 /knockback reload 重载，或用 /knockback <等级> 直接改。
+
+# 击退等级：按原版击退附魔等级计算（1 = 击退 I，2 = 击退 II……）。
+# 20 级已经非常强（几十格量级），建议先进服试手感再调；0 = 关闭。
+level: 20
+
+# 远程攻击（骷髅箭、烈焰人火球、女巫药水、监守者音波等）是否同样击退。
+include-projectiles: true
+
+# 玩家举盾格挡时是否免击退（与原版行为一致）。
+skip-when-shielding: true
+
+# 是否受“击退抗性”属性影响。
+respect-knockback-resistance: true
+
+# 竖直上挑：基础值 + 每点“击退强度”增加的量，最终不超过 vertical-max。
+# 20 级约 0.7（约 3 格高），80 级约 1.6（约 16 格高），这样高等级才会“飞起来”。
+vertical-boost: 0.4
+vertical-per-strength: 0.03
+vertical-max: 2.0
+
+# 水平击退强度上限。数值过大时一 tick 跨几十格，客户端渲染/区块加载跟不上，
+# 看起来会像瞬移或被拉回；默认限制到 15，20 级（强度 10）不受影响。0 = 不限制。
+horizontal-max: 15.0
+
+# 输出每次击退/跳过的调试日志，排查“为什么这次没击退”时设为 true。
+debug: false
