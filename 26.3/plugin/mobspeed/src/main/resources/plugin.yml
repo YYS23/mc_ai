@@ -1,0 +1,6 @@
+name: McMobSpeed
+version: 1.0.0
+main: com.carvs.mcmobspeed.McMobSpeedPlugin
+api-version: '26.3'
+description: Gives an infinite Speed effect to every non-player living entity.
+author: Carvs

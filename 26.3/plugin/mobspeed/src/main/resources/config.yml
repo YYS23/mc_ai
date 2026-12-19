@@ -1,0 +1,14 @@
+# McMobSpeed 配置文件
+# 改完后重启服务端生效。
+
+# 是否启用。
+enabled: true
+
+# 药水等级：0 = 速度 I，1 = 速度 II，2 = 速度 III。
+amplifier: 1
+
+# 是否隐藏速度粒子，避免每个生物身上一直冒粒子。
+hide-particles: true
+
+# 周期补齐间隔（tick）。100 = 5 秒；0 = 关闭周期扫描，只靠生成/区块加载事件。
+refresh-interval-ticks: 100
