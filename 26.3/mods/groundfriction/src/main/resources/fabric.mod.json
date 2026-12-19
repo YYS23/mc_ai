@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "groundfriction",
+  "version": "1.0.0",
+  "name": "地面摩擦",
+  "description": "把所有方块的地面摩擦统一改成设定值（默认 0.999，几乎不减速），玩家、生物、掉落物一致生效；与工作台炸弹兼容，可用 /friction 指令即时调整。",
+  "authors": [
+    "豆包"
+  ],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "groundfriction.GroundFrictionMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.0",
+    "minecraft": "*",
+    "java": ">=25"
+  },
+  "mixins": [
+    {
+      "config": "groundfriction.mixins.json"
+    }
+  ]
+}
