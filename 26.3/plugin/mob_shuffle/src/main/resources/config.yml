@@ -1,0 +1,33 @@
+# 是否启用每 90 秒随机刷新生物
+enabled: true
+
+# 刷新间隔（秒）
+interval-seconds: 90
+
+# 已被命名牌命名的生物不参与刷新
+protect-named: true
+
+# 已被驯服的宠物（狼、猫、马等）不参与刷新
+protect-tamed: true
+
+# 是否按百分比保留原生物的剩余生命值（false 则直接以新生物默认满血刷新）
+keep-health-ratio: false
+
+# 不被刷新成其他生物的实体（不会被替换掉）
+excluded-from-replace:
+  - ENDER_DRAGON
+  - WITHER
+  - BLAZE
+
+# 绝对不会被随机生成出来的实体
+excluded-from-spawn:
+  - ENDER_DRAGON
+
+# 低概率出现的 Boss 池（除末影龙外的 Boss 与高危生物）
+rare-boss-mobs:
+  - WITHER
+  - WARDEN
+  - ELDER_GUARDIAN
+
+# 每次生物刷新时，变成 rare-boss-mobs 中生物的总概率（0.002 = 0.2%，即约 1/500）
+rare-boss-chance: 0.002

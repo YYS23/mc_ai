@@ -1,0 +1,15 @@
+name: MobShuffle
+version: 1.0.0
+main: com.mcmob.mobshuffle.MobShufflePlugin
+api-version: '1.21'
+description: Randomly shuffles all loaded mobs into other mobs every 90 seconds.
+commands:
+  mobshuffle:
+    description: Manage MobShuffle timer and configuration.
+    aliases: [ms]
+    permission: mobshuffle.admin
+    usage: /<command> <start|stop|now|time <seconds>|status|reload>
+permissions:
+  mobshuffle.admin:
+    description: Allows managing MobShuffle.
+    default: op
