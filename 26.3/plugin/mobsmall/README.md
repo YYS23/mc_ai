@@ -7,3 +7,5 @@
 /small type <生物> reset	取消该生物的单独倍率（remove 同义）
 /small reload	重载 config.yml、重启定时补齐并重新扫描全部生物
 /small rescan	立即重新扫描并处理一遍已加载的生物
+
+末影龙无法缩小，有bug
