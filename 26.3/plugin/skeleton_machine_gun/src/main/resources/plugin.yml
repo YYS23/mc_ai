@@ -1,0 +1,14 @@
+name: MachineGunSkeleton
+version: 1.0.0
+main: com.example.mgskeleton.MachineGunSkeletonPlugin
+api-version: '1.21'
+description: Turns skeletons into rapid-fire machine gunners.
+commands:
+  mgskeleton:
+    description: Manage MachineGunSkeleton plugin
+    usage: /<command> <toggle|reload|status>
+    permission: mgskeleton.admin
+permissions:
+  mgskeleton.admin:
+    description: Allows controlling MachineGunSkeleton
+    default: op

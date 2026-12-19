@@ -1,0 +1,31 @@
+# 是否启用插件（所有持弓/弩用箭生物攻速增加）
+enabled: true
+
+# 射击间隔（tick），20 tick = 1 秒
+# 2 = 每秒 10 发，1 = 每秒 20 发
+fire-interval-ticks: 2
+
+# 最大索敌/射击距离（格）
+range: 24.0
+
+# 箭矢初速度（2.0 配合基础箭伤 2.0 约等于原版困难模式 4.0 点 / 2 颗心伤害）
+arrow-speed: 2.0
+
+# 弹道随机散布（越大越像扫射）
+spread: 0.06
+
+# 箭矢基础伤害（原版弓箭基础值为 2.0，实际伤害由 箭速 × 基础伤害 计算，对齐困难模式 3~5 点）
+arrow-base-damage: 2.0
+
+# 是否播放射箭音效
+play-sound: true
+
+# 其他生物刷新时有概率变成小白（Boss 类不会转变）
+spawn-conversion:
+  enabled: true
+  # 是否仅敌对生物会转变（true = 不会把牛羊村民等中立/友好生物变成小白）
+  only-hostile-mobs: true
+  # 主世界 / 下界转变概率（0.10 = 10%）
+  default-chance: 0.10
+  # 末地转变概率（0.30 = 30%）
+  end-chance: 0.30
