@@ -1,0 +1,28 @@
+# McSmall：把所有生物缩小
+enabled: true
+
+# 默认体型倍率，原版 scale 属性允许 0.0625 ~ 16
+# 0.35 约为原体型的 1/3，想要更小可以调到 0.2
+scale: 0.35
+
+# 给个别生物单独设倍率，优先级高于上面的 scale
+# 末影龙体型本来就大，缩一半既明显变小又不至于太小
+type-scales:
+  ender_dragon: 0.5
+
+# 是否也缩小玩家（联机时慎开）
+affect-players: false
+
+# 是否跳过盔甲架
+skip-armor-stands: true
+
+# 完全不参与缩放的生物类型，写去掉 minecraft: 前缀的小写 ID
+skip-types:
+  - wither
+
+# 血量和攻击力是否跟着体型等比缩小（默认只改尺寸，保持原版手感）
+scale-health: false
+scale-damage: false
+
+# 定时补齐间隔（tick，20 tick = 1 秒），0 表示关闭
+sweep-interval-ticks: 200

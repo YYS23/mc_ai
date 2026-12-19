@@ -1,0 +1,15 @@
+name: McSmall
+version: 1.0.0
+main: com.carvs.mcsmall.McSmallPlugin
+api-version: '26.3'
+description: Shrinks every mob to a tiny size through the vanilla scale attribute.
+author: Carvs
+commands:
+  small:
+    description: McSmall control command
+    usage: /small <info|scale|reload|rescan>
+    permission: mcsmall.admin
+permissions:
+  mcsmall.admin:
+    description: Allows using /small
+    default: op
