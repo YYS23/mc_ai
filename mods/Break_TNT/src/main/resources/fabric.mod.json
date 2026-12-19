@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "tntdig",
+  "version": "1.0.0",
+  "name": "TNT 世界",
+  "description": "玩家破坏任何方块时在原地生成点燃的 TNT；所有生物（烈焰人、末影龙除外）获得苦力怕的追踪与自爆行为。两个功能可分别开关。",
+  "authors": [
+    "豆包"
+  ],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "tntdig.TntDigMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.0",
+    "minecraft": "*",
+    "java": ">=25"
+  },
+  "mixins": [
+    {
+      "config": "tntdig.mixins.json"
+    }
+  ]
+}
