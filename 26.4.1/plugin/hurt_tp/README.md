@@ -70,29 +70,6 @@
 | `dimension-names` | `主世界` / `下界` / `末地` | 各维度显示名称 |
 | `debug` | `false` | 是否在控制台输出调试日志 |
 
-## 目录结构
-
-```text
-mc_hurt_tp/
-├─ build.ps1                          # 本地 JDK 25 编译打包脚本
-├─ build.bat                          # 双击调用 build.ps1 的批处理入口
-├─ README.md
-├─ dist/
-│  └─ HurtTP-1.0.0.jar                # 编译产物
-└─ src/main/
-   ├─ resources/
-   │  ├─ plugin.yml
-   │  └─ config.yml
-   └─ java/com/yys/hurttp/
-      ├─ HurtTpPlugin.java            # 插件入口
-      ├─ ConfigManager.java           # 配置加载与校验
-      ├─ EndUnlockManager.java        # 末地解锁状态持久化与广播
-      ├─ EndUnlockListener.java       # 末地进入监听
-      ├─ DamageListener.java          # 受伤/死亡/退出事件监听
-      ├─ TeleportService.java         # 维度选择、异步寻点、高空与 ActionBar
-      └─ HurtTpCommand.java           # /hurttp 管理命令与补全
-```
-
 ## 构建与部署
 
 项目无需 Maven / Gradle，直接调用本地 JDK 25 与服务端 `libraries/` 目录编译。
@@ -110,5 +87,4 @@ mc_hurt_tp/
   .\build.ps1 -PaperDir "D:\servers\paper-26.4" -Version "1.0.0"
   ```
 
-* **输出位置**：`dist\HurtTP-1.0.0.jar`（脚本不会自动复制到服务端 `plugins\` 目录）。
-* **部署**：将 `dist\HurtTP-1.0.0.jar` 手动放入 `E:\aiworkspace\26.4paper\plugins\`（或 Paper 26.4.1 服务端的 `plugins\` 目录）并重启服务端，首次启动会自动生成 `plugins\HurtTP\config.yml`。
+* **部署**：首次启动会自动生成 `plugins\HurtTP\config.yml`。
