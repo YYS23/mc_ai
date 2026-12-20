@@ -1,0 +1,15 @@
+name: HurtTP
+version: '1.0.0'
+main: com.yys.hurttp.HurtTpPlugin
+api-version: '26.4'
+author: YYS
+description: Random teleport plugin triggered when players take damage (MC 26.4 / 26.4.1 Paper).
+commands:
+  hurttp:
+    description: Manage HurtTP plugin
+    usage: /hurttp <status|reload|unlock|lock>
+    permission: hurttp.admin
+permissions:
+  hurttp.admin:
+    description: Allows managing HurtTP settings and End unlock state
+    default: op

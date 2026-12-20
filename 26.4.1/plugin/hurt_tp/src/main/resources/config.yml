@@ -1,0 +1,68 @@
+# HurtTP 配置文件 (Minecraft 26.4 / 26.4.1 Paper)
+
+# 每次触发随机传送时，前往“其他维度”的总概率 (0.0 ~ 1.0)
+# 未解锁末地时: 90% 留当前维度，10% 去另一个维度 (主世界 <-> 下界)
+# 解锁末地后:   90% 留当前维度，10% 在另外两个维度间平分 (各 5%)
+other-dimension-chance: 0.10
+
+# 高空传送触发概率 (0.0 ~ 1.0)，下界不适用该规则
+high-sky-chance: 0.05
+
+# 高空传送附加高度 (基于安全落点地表脚下 Y + offset)
+high-sky-offset: 100
+
+# 是否将高空传送 Y 限制在世界建筑高度上限内
+high-sky-clamp-max-height: false
+
+# 最大随机坐标半径 (默认全 MC 范围 ±29,999,984，同时受 WorldBorder 约束)
+max-radius: 29999984
+
+# 距离 WorldBorder 边界的内缩格数
+border-margin: 16
+
+# 每次传送最多异步加载多少个候选区块
+max-attempts: 24
+
+# 每个已加载区块内最多采样多少个坐标 (先测随机原坐标，再采同区块其他点)
+samples-per-chunk: 4
+
+# 冷却时间 (tick, 20 ticks = 1 秒；0 表示无冷却)
+cooldown-ticks: 0
+
+# 传送前/后是否清零掉落距离
+reset-fall-distance: true
+
+# 是否忽略最终伤害 <= 0 的事件 (例如盾牌完全格挡、雪球击退)
+ignore-zero-damage: true
+
+# 主世界是否允许直接落点在水面
+allow-water: true
+
+# 下界安全寻点 Y 范围 (避开基岩顶层)
+nether-min-y: 31
+nether-max-y: 120
+
+# 末地多次寻点均命中虚空时，是否生成 3x3 临时安全平台
+end-fallback-platform-enabled: true
+end-fallback-platform-y: 64
+end-fallback-platform-material: OBSIDIAN
+
+# 首次解锁末地时是否全服广播
+broadcast-end-unlock: true
+end-unlock-message: "§6[HurtTP] §e玩家 {player} 首次进入了末地！随机传送维度池现已解锁末地。"
+
+# 传送后在经验条上方 (ActionBar) 显示坐标
+actionbar-enabled: true
+# 持续时间 (tick, 40 ticks = 2 秒)
+actionbar-duration-ticks: 40
+# 支持占位符: {dimension}, {world}, {x}, {y}, {z}
+actionbar-format: "§a{dimension} §fX: {x}  Y: {y}  Z: {z}"
+
+# 维度显示名称
+dimension-names:
+  overworld: "主世界"
+  nether: "下界"
+  end: "末地"
+
+# 是否在控制台输出调试日志
+debug: false
